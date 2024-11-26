@@ -43,6 +43,32 @@ These attributes are exposed in the inspector:
 
 ### Functions
 
+#### SetDateTime
+Sets the new date and time, then updates the sun's position based on it.
+```
+void SetDateTime(DateTime newDateTime)
+```
+**Parameters:**
+* `newDateTime`: The new date and time
+
+#### SetSunPosition
+Update the sun's position based on the date and time.
+```
+void SetSunPosition(DateTime dateTime)
+```
+**Parameters:**
+* `dateTime`: The date and time
+
+#### SetDayFraction
+Linearly interpolates the time of day between 00:00 and 23:59 based on the fraction provided.
+Updates sun position.
+Accepts values from 0 to 1.
+```
+public void SetDayFraction(float frac)
+```
+**Parameters:**
+* `frac`: A value between 0 and 1 (inclusive).
+
 ## Sun Input Actions
 
 # Prefabs
