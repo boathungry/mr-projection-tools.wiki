@@ -71,4 +71,10 @@ public void SetDayFraction(float frac)
 
 ## Sun Input Actions
 
+### Move
+Advance or reverse time based on whether the input is positive or negative.
+Default bindings:
+- Negative: Left arrow (Keyboard)
+- Positive: Right arrow (Keyboard)
+
 # Prefabs
